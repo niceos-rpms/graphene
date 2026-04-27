@@ -1,0 +1,109 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:ebassi:graphene:*:*:*:*:*:*:*:*",
+      "reason": "github ebassi/graphene"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:graphene:graphene:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "gobject-introspection-devel",
+      "meson >= 0.50.1",
+      "ninja-build",
+      "pkgconfig(gobject-2.0) >= 2.30.0"
+    ],
+    "Requires": [
+      "graphene(x86-64) = 1.10.8-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/graphene@1.10.8-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "cf49968d624b4fc3845f641e87734e70f7cd30c365a0902d85b6c0de522cf358",
+  "metadata_format": 2,
+  "package_dir": "graphene",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/graphene.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "graphene-1.10.8.tar.xz",
+        "gost12": "761029d7c13176822fc31b2465efb8c58ae736b502129d384f041648eda7e938",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "graphene-1.10.8.tar.xz",
+        "remote_url": "https://download.gnome.org/sources/graphene/1.10/graphene-1.10.8.tar.xz",
+        "sha256": "a37bb0e78a419dcbeaa9c7027bcff52f5ec2367c25ec859da31dfde2928f279a",
+        "size": 333924,
+        "token": "https://download.gnome.org/sources/graphene/1.10/graphene-1.10.8.tar.xz",
+        "wanted": "graphene-1.10.8.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.10.8-1",
+    "gost12": "ecbdefa2320f7da22bf1aeb728d1222e23f84b8068091bc2561d4102a51c917f",
+    "license": "MIT",
+    "name_tag": "graphene",
+    "preprocessed_sha256": "e934239b614eb5d3e9b7b58abaf329d8eb85e4854a2384a87fe5c4f541567171",
+    "release": "1",
+    "sha256": "e9582afa6f86a4d45e37a51c794dab09050175e8ab5701429ffb67b5e068e80f",
+    "summary": "Graphics math and geometry library",
+    "url": "https://github.com/ebassi/graphene",
+    "version": "1.10.8"
+  },
+  "upstream_hints": {
+    "github": [
+      "ebassi/graphene"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "download.gnome.org",
+      "github.com"
+    ]
+  }
+}

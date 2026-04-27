@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ebassi/graphene"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "graphene",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "graphene"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.10.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e9582afa6f86a4d45e37a51c794dab09050175e8ab5701429ffb67b5e068e80f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "cf49968d624b4fc3845f641e87734e70f7cd30c365a0902d85b6c0de522cf358"
+        }
+      ],
+      "purl": "pkg:rpm/graphene@1.10.8-1",
+      "type": "library",
+      "version": "1.10.8-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a37bb0e78a419dcbeaa9c7027bcff52f5ec2367c25ec859da31dfde2928f279a"
+        }
+      ],
+      "name": "graphene-1.10.8.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://download.gnome.org/sources/graphene/1.10/graphene-1.10.8.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "graphene-1.10.8.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ebassi/graphene"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "graphene",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "graphene"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.10.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e9582afa6f86a4d45e37a51c794dab09050175e8ab5701429ffb67b5e068e80f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "cf49968d624b4fc3845f641e87734e70f7cd30c365a0902d85b6c0de522cf358"
+        }
+      ],
+      "purl": "pkg:rpm/graphene@1.10.8-1",
+      "type": "library",
+      "version": "1.10.8-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

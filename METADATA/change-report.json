@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "graphene",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.10.8-1",
+        "old": "1.10.8-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "graphene",
+        "old": "graphene"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.10.8",
+        "old": "1.10.8"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "graphene-1.10.8.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "e9582afa6f86a4d45e37a51c794dab09050175e8ab5701429ffb67b5e068e80f",
+      "exists_in_core": true,
+      "new_sha256": "e9582afa6f86a4d45e37a51c794dab09050175e8ab5701429ffb67b5e068e80f",
+      "old_lock_sha256": "e9582afa6f86a4d45e37a51c794dab09050175e8ab5701429ffb67b5e068e80f"
+    },
+    "spec_file": "graphene.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "graphene",
+  "run_id": "20260427T175349Z"
+}

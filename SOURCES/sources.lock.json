@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "graphene-1.10.8.tar.xz",
+      "gost12": "761029d7c13176822fc31b2465efb8c58ae736b502129d384f041648eda7e938",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "graphene-1.10.8.tar.xz",
+      "remote_url": "https://download.gnome.org/sources/graphene/1.10/graphene-1.10.8.tar.xz",
+      "sha256": "a37bb0e78a419dcbeaa9c7027bcff52f5ec2367c25ec859da31dfde2928f279a",
+      "size": 333924,
+      "token": "https://download.gnome.org/sources/graphene/1.10/graphene-1.10.8.tar.xz",
+      "wanted": "graphene-1.10.8.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "graphene",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.10.8-1",
+    "name": "graphene",
+    "release": "1",
+    "version": "1.10.8"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "graphene.spec",
+    "gost12": "ecbdefa2320f7da22bf1aeb728d1222e23f84b8068091bc2561d4102a51c917f",
+    "preprocessed_sha256": "e934239b614eb5d3e9b7b58abaf329d8eb85e4854a2384a87fe5c4f541567171",
+    "sha256": "e9582afa6f86a4d45e37a51c794dab09050175e8ab5701429ffb67b5e068e80f"
+  }
+}
